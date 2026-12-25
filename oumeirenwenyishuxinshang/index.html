@@ -1,0 +1,799 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>欧美人文艺术欣赏ppt_欧美人文艺术演示素材_西方艺术鉴赏课件</title>
+<meta name="description" content="欧美人文艺术欣赏ppt资源站，提供文艺复兴、巴洛克到现代主义的演示课件素材、赏析要点与结构建议，附制作模板参考与关键词筛选。">
+<meta name="keywords" content="欧美人文艺术欣赏ppt,艺术欣赏演示文稿,西方艺术鉴赏,人文艺术课件">
+<link rel="canonical" href="https://www.example-artppt.com/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "欧美人文艺术欣赏ppt",
+  "url": "https://www.example-artppt.com/",
+  "description": "欧美人文艺术欣赏ppt演示素材与课件结构参考站点",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "欧美人文艺术欣赏ppt",
+    "url": "https://www.example-artppt.com/"
+  }
+}
+</script>
+<style>
+:root{
+  --main:#1f4e79;
+  --main-deep:#14364f;
+  --accent:#c8791c;
+  --accent-soft:#f3e0c4;
+  --ink:#1c2733;
+  --muted:#5a6a7a;
+  --line:#dbe3ec;
+  --bg:#f4f7fb;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(20,54,79,.10);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;font-size:100%;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--main);text-decoration:none;}
+a:hover,a:focus{color:var(--accent);}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;}
+.container{width:min(1180px,92vw);margin:0 auto;}
+
+/* ---------- Header ---------- */
+header.site-head{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.head-inner{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:1rem;padding:.7rem 0;
+}
+.logo{
+  font-size:1.16rem;font-weight:800;letter-spacing:.4px;
+  color:var(--main-deep);display:flex;align-items:center;gap:.55rem;
+}
+.logo .dot{
+  width:1.55rem;height:1.55rem;border-radius:50%;
+  background:linear-gradient(135deg,var(--accent),var(--main));
+  display:inline-block;flex:0 0 auto;
+}
+.nav-toggle{
+  display:none;background:var(--main);color:#fff;border:0;
+  border-radius:10px;padding:.45rem .8rem;font-size:.9rem;cursor:pointer;
+}
+nav.main-nav ul{
+  list-style:none;display:flex;gap:1.4rem;margin:0;padding:0;
+}
+nav.main-nav a{
+  font-size:.95rem;font-weight:600;color:var(--muted);padding:.25rem 0;
+  border-bottom:2px solid transparent;
+}
+nav.main-nav a:hover,nav.main-nav a:focus{color:var(--main);border-bottom-color:var(--accent);}
+
+/* ---------- Hero ---------- */
+.hero{
+  position:relative;color:#fff;
+  background:linear-gradient(120deg,var(--main-deep) 0%,var(--main) 55%,#2f6a9b 100%);
+  overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 82% 20%,rgba(200,121,28,.42),transparent 55%);
+  pointer-events:none;
+}
+.hero-inner{
+  position:relative;z-index:2;
+  display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;
+  align-items:center;padding:3.6rem 0 3.2rem;
+}
+h1{
+  font-size:clamp(1.7rem,3.4vw,2.6rem);line-height:1.28;margin:0 0 1rem;
+  letter-spacing:.5px;
+}
+.hero p.lead{font-size:1.02rem;color:#dce8f4;margin:0 0 1.5rem;max-width:46ch;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;}
+.btn{
+  display:inline-block;border-radius:999px;padding:.62rem 1.35rem;
+  font-size:.95rem;font-weight:700;border:2px solid transparent;cursor:pointer;
+  transition:transform .18s ease,background .18s ease,color .18s ease;
+}
+.btn-primary{background:var(--accent);color:#fff;}
+.btn-primary:hover,.btn-primary:focus{background:#e08e2b;transform:translateY(-2px);color:#fff;}
+.btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.55);}
+.btn-ghost:hover,.btn-ghost:focus{background:rgba(255,255,255,.14);color:#fff;transform:translateY(-2px);}
+.hero-figure{
+  border-radius:var(--radius);overflow:hidden;box-shadow:0 18px 40px rgba(0,0,0,.28);
+  border:1px solid rgba(255,255,255,.18);
+}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;width:100%;}
+
+/* ---------- Section base ---------- */
+section{padding:3.4rem 0;}
+section:nth-of-type(even){background:#fff;}
+.sec-head{max-width:64ch;margin-bottom:1.8rem;}
+.sec-head h2{
+  font-size:clamp(1.35rem,2.4vw,1.85rem);margin:0 0 .5rem;color:var(--main-deep);
+  letter-spacing:.3px;
+}
+.sec-head p{margin:0;color:var(--muted);font-size:.98rem;}
+.tagline{
+  display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:1.4px;
+  color:var(--accent);text-transform:uppercase;margin-bottom:.4rem;
+}
+
+/* ---------- Grid cards ---------- */
+.grid{display:grid;gap:1.4rem;}
+.grid-3{grid-template-columns:repeat(auto-fit,minmax(260px,1fr));}
+.grid-2{grid-template-columns:repeat(auto-fit,minmax(320px,1fr));}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#c4d4e6;}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%;}
+.card-body{padding:1.05rem 1.15rem 1.25rem;flex:1;display:flex;flex-direction:column;}
+.card-body h3{font-size:1.06rem;margin:0 0 .45rem;color:var(--main-deep);}
+.card-body p{font-size:.93rem;color:var(--muted);margin:0 0 .9rem;flex:1;}
+.card-meta{
+  display:flex;justify-content:space-between;align-items:center;gap:.6rem;
+  font-size:.82rem;color:var(--muted);border-top:1px dashed var(--line);padding-top:.7rem;
+}
+.chip{
+  background:var(--accent-soft);color:#8a5510;border-radius:999px;
+  padding:.12rem .62rem;font-size:.76rem;font-weight:700;
+}
+
+/* ---------- Filter ---------- */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.5rem;}
+.filter-bar input[type="search"]{
+  flex:1 1 260px;min-width:200px;padding:.6rem .9rem;border:1px solid var(--line);
+  border-radius:10px;font-size:.95rem;background:#fff;color:var(--ink);
+}
+.filter-bar input[type="search"]:focus{border-color:var(--main);outline:none;box-shadow:0 0 0 3px rgba(31,78,121,.15);}
+.tag-btn{
+  border:1px solid var(--line);background:#fff;color:var(--muted);
+  border-radius:999px;padding:.4rem .95rem;font-size:.85rem;cursor:pointer;
+  transition:background .18s,color .18s,border-color .18s;
+}
+.tag-btn:hover{border-color:var(--main);color:var(--main);}
+.tag-btn[aria-pressed="true"]{background:var(--main);color:#fff;border-color:var(--main);}
+.empty-tip{
+  display:none;padding:1.6rem;text-align:center;color:var(--muted);
+  border:1px dashed var(--line);border-radius:var(--radius);background:#fff;
+}
+
+/* ---------- Timeline ---------- */
+.timeline{position:relative;padding-left:1.6rem;border-left:2px solid var(--line);}
+.timeline .t-item{position:relative;margin-bottom:1.5rem;}
+.timeline .t-item::before{
+  content:"";position:absolute;left:-2rem;top:.45rem;width:.8rem;height:.8rem;
+  border-radius:50%;background:var(--accent);border:3px solid #fff;box-shadow:0 0 0 2px var(--accent-soft);
+}
+.t-item h3{font-size:1.02rem;margin:0 0 .25rem;color:var(--main-deep);}
+.t-item .era{font-size:.8rem;color:var(--accent);font-weight:700;letter-spacing:.6px;}
+.t-item p{font-size:.93rem;color:var(--muted);margin:.35rem 0 0;}
+
+/* ---------- Steps ---------- */
+.steps{display:grid;gap:1.1rem;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));}
+.step{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem 1.15rem;
+}
+.step .num{
+  display:inline-flex;width:2.1rem;height:2.1rem;border-radius:50%;
+  background:var(--main);color:#fff;align-items:center;justify-content:center;
+  font-weight:800;font-size:.9rem;margin-bottom:.65rem;
+}
+.step h3{font-size:1rem;margin:0 0 .35rem;color:var(--main-deep);}
+.step p{font-size:.9rem;color:var(--muted);margin:0;}
+
+/* ---------- FAQ ---------- */
+.faq-list{display:grid;gap:.75rem;}
+.faq-item{
+  background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;
+}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;cursor:pointer;
+  padding:.95rem 1.1rem;font-size:.98rem;font-weight:700;color:var(--main-deep);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q:hover{background:#f7fafd;}
+.faq-q .arrow{transition:transform .2s ease;color:var(--accent);font-weight:800;}
+.faq-item[data-open="true"] .faq-q .arrow{transform:rotate(45deg);}
+.faq-a{
+  display:none;padding:0 1.1rem 1rem;font-size:.92rem;color:var(--muted);
+  border-top:1px solid var(--line);margin-top:0;padding-top:.85rem;
+}
+.faq-item[data-open="true"] .faq-a{display:block;}
+
+/* ---------- Actions / interactive ---------- */
+.action-row{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.2rem;}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:.4rem;
+  background:#fff;border:1px solid var(--line);border-radius:999px;
+  padding:.48rem 1rem;font-size:.88rem;font-weight:600;color:var(--muted);
+  cursor:pointer;transition:all .18s ease;
+}
+.icon-btn:hover{border-color:var(--main);color:var(--main);transform:translateY(-1px);}
+.icon-btn.is-active{background:var(--main);color:#fff;border-color:var(--main);}
+.icon-btn.liked{background:#b3323c;color:#fff;border-color:#b3323c;}
+.icon-btn.faved{background:var(--accent);color:#fff;border-color:var(--accent);}
+
+/* ---------- Quote band ---------- */
+.band{
+  background:var(--main-deep);color:#e7f0f8;border-radius:var(--radius);
+  padding:2rem 1.8rem;margin-top:1rem;
+}
+.band h2{color:#fff;font-size:1.3rem;margin:0 0 .7rem;}
+.band p{margin:0 0 .5rem;font-size:.95rem;color:#c9dcee;}
+.band small{color:#9fb8cf;font-size:.82rem;}
+
+/* ---------- Footer ---------- */
+footer.site-foot{
+  background:#102b3d;color:#b9cddd;padding:2.4rem 0 1.4rem;margin-top:1rem;
+}
+.foot-grid{
+  display:grid;gap:1.6rem;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+  padding-bottom:1.4rem;border-bottom:1px solid rgba(255,255,255,.12);
+}
+footer h3{font-size:.95rem;color:#fff;margin:0 0 .7rem;letter-spacing:.5px;}
+footer ul{list-style:none;margin:0;padding:0;}
+footer li{margin-bottom:.4rem;font-size:.88rem;}
+footer a{color:#b9cddd;}
+footer a:hover,footer a:focus{color:var(--accent);}
+.foot-bottom{
+  display:flex;flex-wrap:wrap;justify-content:space-between;gap:.6rem;
+  padding-top:1rem;font-size:.82rem;color:#8ea9bf;
+}
+
+/* ---------- Toast & modal ---------- */
+#toast{
+  position:fixed;left:50%;bottom:5.5rem;transform:translate(-50%,20px);
+  background:var(--main-deep);color:#fff;padding:.6rem 1.2rem;border-radius:999px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:all .3s ease;z-index:99;
+  box-shadow:0 8px 22px rgba(0,0,0,.25);
+}
+#toast.show{opacity:1;transform:translate(-50%,0);}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(12,28,40,.6);display:none;
+  align-items:center;justify-content:center;padding:1rem;z-index:120;
+}
+.modal-mask.show{display:flex;}
+.modal{
+  background:#fff;border-radius:var(--radius);max-width:520px;width:100%;
+  padding:1.6rem;box-shadow:0 20px 50px rgba(0,0,0,.3);
+  animation:pop .22s ease;
+}
+@keyframes pop{from{transform:scale(.94);opacity:0;}to{transform:scale(1);opacity:1;}}
+.modal h3{margin:0 0 .6rem;color:var(--main-deep);font-size:1.1rem;}
+.modal p{font-size:.93rem;color:var(--muted);margin:.3rem 0;}
+.modal textarea{
+  width:100%;min-height:96px;border:1px solid var(--line);border-radius:10px;
+  padding:.7rem;font-size:.92rem;font-family:inherit;margin:.7rem 0;
+}
+.modal .modal-actions{display:flex;justify-content:flex-end;gap:.6rem;margin-top:.6rem;}
+
+#toTop{
+  position:fixed;right:1.1rem;bottom:1.6rem;width:2.9rem;height:2.9rem;
+  border-radius:50%;border:0;background:var(--main);color:#fff;font-size:1.05rem;
+  cursor:pointer;box-shadow:var(--shadow);opacity:0;pointer-events:none;
+  transition:opacity .25s ease,transform .25s ease;z-index:80;
+}
+#toTop.show{opacity:1;pointer-events:auto;}
+#toTop:hover{transform:translateY(-3px);background:var(--accent);}
+
+/* ---------- Responsive ---------- */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:1.8rem;padding:2.6rem 0;}
+  .hero p.lead{max-width:100%;}
+  .hero-figure{order:-1;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block;}
+  nav.main-nav{
+    position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);
+    display:none;box-shadow:var(--shadow);
+  }
+  nav.main-nav.open{display:block;}
+  nav.main-nav ul{flex-direction:column;gap:0;padding:.4rem 0;}
+  nav.main-nav li{border-bottom:1px solid var(--line);}
+  nav.main-nav li:last-child{border-bottom:0;}
+  nav.main-nav a{display:block;padding:.85rem 5vw;}
+  section{padding:2.5rem 0;}
+  .timeline{padding-left:1.2rem;}
+  body{font-size:.97rem;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none !important;transition:none !important;scroll-behavior:auto !important;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-head">
+  <div class="container head-inner">
+    <a class="logo" href="#top"><span class="dot" aria-hidden="true"></span>欧美人文艺术欣赏ppt</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#topics">主题素材</a></li>
+        <li><a href="#history">年代脉络</a></li>
+        <li><a href="#method">制作方法</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">投稿合作</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<section class="hero" id="top">
+  <div class="container hero-inner">
+    <div>
+      <h1>欧美人文艺术欣赏ppt 演示素材与结构参考</h1>
+      <p class="lead">从文艺复兴的人文曙光到现代主义的自由表达，把厚重的艺术史整理成一份讲得清、看得懂、拿得出手的演示文稿。</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#topics">浏览主题素材</a>
+        <a class="btn btn-ghost" href="#method">查看制作流程</a>
+      </div>
+    </div>
+    <figure class="hero-figure">
+      <img src="https://images.unsplash.com/photo-1499781350541-7783f6c6a0c8?auto=format&fit=crop&w=900&q=70" alt="美术馆长廊中悬挂的欧美古典油画与现代雕塑">
+    </figure>
+  </div>
+</section>
+
+<section id="topics">
+  <div class="container">
+    <div class="sec-head">
+      <span class="tagline">Topics</span>
+      <h2>按主题筛选：欧美人文艺术欣赏ppt 的六大常用方向</h2>
+      <p>输入关键词或点击标签，快速定位你需要的课件方向。每一组素材都围绕时代背景、代表作品与欣赏要点展开，便于直接嵌入演示文稿。</p>
+    </div>
+
+    <div class="filter-bar">
+      <input type="search" id="searchInput" placeholder="搜索主题，例如：文艺复兴 / 肖像 / 雕塑" aria-label="搜索艺术主题">
+      <button class="tag-btn" data-tag="all" aria-pressed="true">全部</button>
+      <button class="tag-btn" data-tag="绘画" aria-pressed="false">绘画</button>
+      <button class="tag-btn" data-tag="建筑" aria-pressed="false">建筑</button>
+      <button class="tag-btn" data-tag="雕塑" aria-pressed="false">雕塑</button>
+      <button class="tag-btn" data-tag="现代" aria-pressed="false">现代</button>
+    </div>
+
+    <div class="grid grid-3" id="cardGrid">
+      <article class="card" data-tag="绘画" data-title="文艺复兴绘画 透视 人文">
+        <img src="https://images.unsplash.com/photo-1579783902614-a3fb3927b6a5?auto=format&fit=crop&w=600&q=70" alt="文艺复兴时期宗教绘画中的透视构图与人物群像">
+        <div class="card-body">
+          <h3>文艺复兴绘画：透视与人性的双重发现</h3>
+          <p>以线性透视法与人体解剖研究为核心，讲清画面纵深如何服务于人文主题，适合作为开篇导入页。</p>
+          <div class="card-meta"><span class="chip">绘画</span><span>建议 4 页</span></div>
+        </div>
+      </article>
+
+      <article class="card" data-tag="建筑" data-title="巴洛克建筑 曲线 光影">
+        <img src="https://images.unsplash.com/photo-1519677100203-a0e668c92439?auto=format&fit=crop&w=600&q=70" alt="巴洛克教堂内部的穹顶与金色曲线装饰">
+        <div class="card-body">
+          <h3>巴洛克建筑：曲线、光影与戏剧性</h3>
+          <p>从教堂穹顶到广场布局，梳理动感曲线的叙事作用，可搭配平面图与实景图做左右对照。</p>
+          <div class="card-meta"><span class="chip">建筑</span><span>建议 3 页</span></div>
+        </div>
+      </article>
+
+      <article class="card" data-tag="雕塑" data-title="古典雕塑 大理石 人体">
+        <img src="https://images.unsplash.com/photo-1552728089-57bdde30beb3?auto=format&fit=crop&w=600&q=70" alt="博物馆中的古典大理石人体雕塑与柔和灯光">
+        <div class="card-body">
+          <h3>古典雕塑：大理石里流动的人体比例</h3>
+          <p>聚焦比例、姿态与衣纹处理，用三组细部特写演示如何读一件雕塑的“重量感”。</p>
+          <div class="card-meta"><span class="chip">雕塑</span><span>建议 3 页</span></div>
+        </div>
+      </article>
+
+      <article class="card" data-tag="绘画" data-title="印象派 光影 户外"> 
+        <img src="https://images.unsplash.com/photo-1541961017774-22349e4a1262?auto=format&fit=crop&w=600&q=70" alt="印象派风格风景画中的笔触与水面反光">
+        <div class="card-body">
+          <h3>印象派光影：瞬间与笔触的解放</h3>
+          <p>拆解色点并列与户外写生的观察方式，配合时间线说明题材从历史转向日常的转变。</p>
+          <div class="card-meta"><span class="chip">绘画</span><span>建议 4 页</span></div>
+        </div>
+      </article>
+
+      <article class="card" data-tag="现代" data-title="现代主义 抽象 构图">
+        <img src="https://images.unsplash.com/photo-1536924940846-227afb31e2a5?auto=format&fit=crop&w=600&q=70" alt="现代主义抽象绘画中的几何色块构图">
+        <div class="card-body">
+          <h3>现代主义抽象：几何、色彩与观看方式</h3>
+          <p>将抽象作品放回工业化与摄影术普及的语境中解释，避免把“看不懂”当成结论。</p>
+          <div class="card-meta"><span class="chip">现代</span><span>建议 3 页</span></div>
+        </div>
+      </article>
+
+      <article class="card" data-tag="建筑" data-title="哥特式 教堂 彩窗">
+        <img src="https://images.unsplash.com/photo-1548013146-72479768bada?auto=format&fit=crop&w=600&q=70" alt="哥特式教堂高耸尖拱与彩色玻璃窗">
+        <div class="card-body">
+          <h3>哥特式教堂：尖拱、肋架与彩色玻璃</h3>
+          <p>用结构示意图搭配立面照片，说明高度如何转化为宗教空间的视觉体验。</p>
+          <div class="card-meta"><span class="chip">建筑</span><span>建议 3 页</span></div>
+        </div>
+      </article>
+    </div>
+    <p class="empty-tip" id="emptyTip">没有匹配的主题，试试「文艺复兴」「肖像」或「雕塑」等关键词。</p>
+  </div>
+</section>
+
+<section id="history">
+  <div class="container">
+    <div class="sec-head">
+      <span class="tagline">Timeline</span>
+      <h2>年代脉络：一条时间线串起欧美人文艺术</h2>
+      <p>演示文稿最怕变成作品堆积。按时间线推进，观众才能理解风格变化背后的社会条件。</p>
+    </div>
+
+    <div class="timeline">
+      <div class="t-item">
+        <span class="era">14—16 世纪</span>
+        <h3>文艺复兴：以人为中心的尺度</h3>
+        <p>透视法、解剖学与古典形式的复兴，使画面有了可信的空间和真实的人体。做这一页时，重点放在“画面为什么像真的”。</p>
+      </div>
+      <div class="t-item">
+        <span class="era">17 世纪</span>
+        <h3>巴洛克：强烈对比中的情绪</h3>
+        <p>明暗对照、戏剧性动态与豪华装饰共同服务于宗教与王权的表达，适合用一组明暗对比图说明光影的叙事功能。</p>
+      </div>
+      <div class="t-item">
+        <span class="era">18—19 世纪</span>
+        <h3>从新古典到印象派：规则与瞬间</h3>
+        <p>理性构图与户外光色观察并行发展，题材从神话历史转向城市日常，观众与作品的关系也随之改变。</p>
+      </div>
+      <div class="t-item">
+        <span class="era">20 世纪至今</span>
+        <h3>现代与当代：形式实验的延续</h3>
+        <p>抽象、拼贴与观念艺术把关注点从“画什么”推向“如何观看”，这一部分建议留出讨论页，鼓励听众表达个人判断。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="method">
+  <div class="container">
+    <div class="sec-head">
+      <span class="tagline">Method</span>
+      <h2>制作方法：让欧美人文艺术欣赏ppt 更专业</h2>
+      <p>克制的版式、稳定的视觉节奏与少量图片说明，比堆满装饰更有效。以下四个步骤可复用到任何艺术主题课件。</p>
+    </div>
+
+    <div class="steps">
+      <div class="step">
+        <span class="num">01</span>
+        <h3>先定问题，再找作品</h3>
+        <p>每份课件只回答两三个问题，例如“透视如何改变观看”“画家为什么反复画同一主题”，再由问题牵出作品。</p>
+      </div>
+      <div class="step">
+        <span class="num">02</span>
+        <h3>一页一图，图注说话</h3>
+        <p>单页控制在一件主作品或一组对照图，图注写清作品名、年代与观察点，避免把正文塞满。</p>
+      </div>
+      <div class="step">
+        <span class="num">03</span>
+        <h3>用色彩区分层级</h3>
+        <p>主色承担标题与强调，中性色承担说明文字，样张与年代标签使用同一强调色，视觉线索保持一致。</p>
+      </div>
+      <div class="step">
+        <span class="num">04</span>
+        <h3>留出讨论与落点</h3>
+        <p>结尾放一张开放式页面，提出与当下生活相关的问题，让欣赏不止停留在“好看”层面。</p>
+      </div>
+    </div>
+
+    <div class="band">
+      <h2>一份好的艺术课件，应该让人想再看一眼</h2>
+      <p>欧美人文艺术欣赏ppt 的价值不在信息量，而在帮观众建立观察方法：看线条的走向，看光从哪里来，看人物的位置为何如此安排。</p>
+      <p>当这些细节被讲清楚，作品就从“名画”变成了可以对话的对象。</p>
+      <small>以上内容供课件设计参考，配图仅作视觉示意。</small>
+    </div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="container">
+    <div class="sec-head">
+      <span class="tagline">FAQ</span>
+      <h2>常见问题：关于课件素材与使用方式</h2>
+      <p>点击问题展开答案，涵盖素材挑选、版式比例与课堂节奏的常见疑问。</p>
+    </div>
+
+    <div class="faq-list" id="faqList">
+      <div class="faq-item" data-open="false">
+        <button class="faq-q" aria-expanded="false">一份欧美人文艺术欣赏ppt 通常需要多少页？<span class="arrow" aria-hidden="true">+</span></button>
+        <div class="faq-a">以 15 至 25 页较为合适。开篇导入 2 页、时代背景 3 页、代表作品赏析 8 至 12 页、总结与讨论 2 页，视觉节奏上每 4 页左右变动一次版式。</div>
+      </div>
+      <div class="faq-item" data-open="false">
+        <button class="faq-q" aria-expanded="false">图片素材如何避免版权风险？<span class="arrow" aria-hidden="true">+</span></button>
+        <div class="faq-a">优先选用公共领域作品与明确标注可商用的图库图片，并在图注中说明来源；教学演示中注明作者、作品名与年代，是基本的学术规范。</div>
+      </div>
+      <div class="faq-item" data-open="false">
+        <button class="faq-q" aria-expanded="false">古典作品名称很长，版面怎么排版？<span class="arrow" aria-hidden="true">+</span></button>
+        <div class="faq-a">标题用简短的中文主题词，完整作品名放进图注小字，并在首次出现时保留原文名称，后续可只写简称，避免每页都重复长串信息。</div>
+      </div>
+      <div class="faq-item" data-open="false">
+        <button class="faq-q" aria-expanded="false">课堂上如何安排欣赏与讲解的比例？<span class="arrow" aria-hidden="true">+</span></button>
+        <div class="faq-a">建议先让观众安静看图十几秒，再提出一个具体观察点，最后讲解背景。作品占画面、讲解占节奏，这样比连续讲背景更有效。</div>
+      </div>
+    </div>
+
+    <div class="action-row">
+      <button class="icon-btn" id="likeBtn" aria-pressed="false">👍 有用 <span id="likeCount">128</span></button>
+      <button class="icon-btn" id="favBtn" aria-pressed="false">★ 收藏本页</button>
+      <button class="icon-btn" id="copyBtn">🔗 复制链接</button>
+      <button class="icon-btn" id="shareBtn">↗ 分享提示</button>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="container">
+    <div class="sec-head">
+      <span class="tagline">Contribute</span>
+      <h2>投稿与合作：一起完善这份艺术课件库</h2>
+      <p>如果你有整理好的年代资料、作品图注或课堂反馈，欢迎提交，我们会按主题归类，帮助更多使用者。</p>
+    </div>
+    <div class="grid grid-2">
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1513364776144-60967b0f800f?auto=format&fit=crop&w=700&q=70" alt="桌面上摊开的艺术画册与彩色画笔">
+        <div class="card-body">
+          <h3>素材征集范围</h3>
+          <p>涵盖文艺复兴、巴洛克、新古典主义、印象派、现代主义等主题的图文素材，也欢迎提交课堂提问设计与学生反馈案例。</p>
+          <button class="btn btn-primary" id="openSubmit" style="align-self:flex-start;">进入投稿入口</button>
+        </div>
+      </div>
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1531058020387-3be344556be6?auto=format&fit=crop&w=700&q=70" alt="展厅内观众在画作前停留观看">
+        <div class="card-body">
+          <h3>内容规范提醒</h3>
+          <p>作品图注需含作品名、作者与年代；引用观点请标注出处；涉及版权受限的现代作品，请以文字描述替代图片。规范说明可随投稿一并提交。</p>
+          <button class="icon-btn" id="reportBtn" style="align-self:flex-start;">反馈问题</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="site-foot" id="footer">
+  <div class="container">
+    <div class="foot-grid">
+      <div>
+        <h3>欧美人文艺术欣赏ppt</h3>
+        <p style="font-size:.86rem;margin:0;color:#9fb8cf;">面向教师、学生与艺术爱好者的演示素材参考站，整理时代脉络、作品赏析与版式建议。</p>
+      </div>
+      <div>
+        <h3>内容导航</h3>
+        <ul>
+          <li><a href="#topics">主题素材</a></li>
+          <li><a href="#history">年代脉络</a></li>
+          <li><a href="#method">制作方法</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>热门关键词</h3>
+        <ul>
+          <li><a href="#topics">文艺复兴课件</a></li>
+          <li><a href="#topics">西方艺术鉴赏</a></li>
+          <li><a href="#topics">古典雕塑赏析</a></li>
+          <li><a href="#topics">现代主义抽象</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>使用说明</h3>
+        <ul>
+          <li>图片仅作版式示意</li>
+          <li>作品信息以公开资料为准</li>
+          <li><a href="#contact">投稿与反馈入口</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 欧美人文艺术欣赏ppt · 内容整理与课件设计参考</span>
+      <span>更新于 2026 年 12 月 24 日</span>
+    </div>
+  </div>
+</footer>
+
+<div id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="submitModal" role="dialog" aria-modal="true" aria-labelledby="submitTitle">
+  <div class="modal">
+    <h3 id="submitTitle">投稿入口</h3>
+    <p>请简要描述你希望提交的素材方向，例如“文艺复兴建筑立面图文”或“印象派光影课堂提问”。</p>
+    <textarea id="submitText" placeholder="填写素材方向、页数预期与联系方式"></textarea>
+    <div class="modal-actions">
+      <button class="btn btn-ghost" style="color:var(--muted);border-color:var(--line);" data-close="submitModal">取消</button>
+      <button class="btn btn-primary" id="submitConfirm">提交</button>
+    </div>
+  </div>
+</div>
+
+<div class="modal-mask" id="reportModal" role="dialog" aria-modal="true" aria-labelledby="reportTitle">
+  <div class="modal">
+    <h3 id="reportTitle">问题反馈</h3>
+    <p>如发现图注年代错误、作品信息不准确或版式建议缺失，请在此说明。</p>
+    <textarea id="reportText" placeholder="请描述发现的问题所在板块与具体内容"></textarea>
+    <div class="modal-actions">
+      <button class="btn btn-ghost" style="color:var(--muted);border-color:var(--line);" data-close="reportModal">取消</button>
+      <button class="btn btn-primary" id="reportConfirm">提交反馈</button>
+    </div>
+  </div>
+</div>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+
+<script>
+(function () {
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function () {
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.querySelectorAll('a').forEach(function (a) {
+    a.addEventListener('click', function () {
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded', 'false');
+    });
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg) {
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function () { toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 搜索与标签筛选 */
+  var searchInput = document.getElementById('searchInput');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var tagBtns = Array.prototype.slice.call(document.querySelectorAll('.tag-btn'));
+  var emptyTip = document.getElementById('emptyTip');
+  var currentTag = 'all';
+
+  function applyFilter() {
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function (card) {
+      var tagOk = currentTag === 'all' || card.dataset.tag === currentTag;
+      var text = (card.dataset.title + ' ' + card.textContent).toLowerCase();
+      var kwOk = !kw || text.indexOf(kw) > -1;
+      var visible = tagOk && kwOk;
+      card.style.display = visible ? '' : 'none';
+      if (visible) shown++;
+    });
+    emptyTip.style.display = shown === 0 ? 'block' : 'none';
+  }
+  searchInput.addEventListener('input', applyFilter);
+  tagBtns.forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      currentTag = btn.dataset.tag;
+      tagBtns.forEach(function (b) { b.setAttribute('aria-pressed', b === btn ? 'true' : 'false'); });
+      applyFilter();
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-item').forEach(function (item) {
+    var btn = item.querySelector('.faq-q');
+    btn.addEventListener('click', function () {
+      var open = item.getAttribute('data-open') === 'true';
+      item.setAttribute('data-open', open ? 'false' : 'true');
+      btn.setAttribute('aria-expanded', open ? 'false' : 'true');
+    });
+  });
+
+  /* 点赞 */
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  likeBtn.addEventListener('click', function () {
+    var liked = likeBtn.classList.toggle('liked');
+    likeBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+    var num = parseInt(likeCount.textContent, 10) || 0;
+    likeCount.textContent = liked ? num + 1 : num - 1;
+    showToast(liked ? '感谢反馈，已记为有用' : '已取消标记');
+  });
+
+  /* 收藏 */
+  var favBtn = document.getElementById('favBtn');
+  favBtn.addEventListener('click', function () {
+    var faved = favBtn.classList.toggle('faved');
+    favBtn.setAttribute('aria-pressed', faved ? 'true' : 'false');
+    favBtn.textContent = faved ? '★ 已收藏' : '★ 收藏本页';
+    showToast(faved ? '已加入收藏，方便下次查看' : '已取消收藏');
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyBtn').addEventListener('click', function () {
+    var url = window.location.href;
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(url).then(function () {
+        showToast('页面链接已复制');
+      }, function () {
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      showToast('当前浏览器不支持自动复制，请手动复制地址栏链接');
+    }
+  });
+
+  /* 分享提示 */
+  document.getElementById('shareBtn').addEventListener('click', function () {
+    showToast('可分享给同学或同事，附上你需要的主题标签');
+  });
+
+  /* 投稿 / 反馈弹窗 */
+  function openModal(id) {
+    var m = document.getElementById(id);
+    m.classList.add('show');
+    var first = m.querySelector('textarea');
+    if (first) first.focus();
+  }
+  function closeModal(id) {
+    document.getElementById(id).classList.remove('show');
+  }
+  document.getElementById('openSubmit').addEventListener('click', function () { openModal('submitModal'); });
+  document.getElementById('reportBtn').addEventListener('click', function () { openModal('reportModal'); });
+  document.querySelectorAll('[data-close]').forEach(function (b) {
+    b.addEventListener('click', function () { closeModal(b.dataset.close); });
+  });
+  document.querySelectorAll('.modal-mask').forEach(function (mask) {
+    mask.addEventListener('click', function (e) {
+      if (e.target === mask) mask.classList.remove('show');
+    });
+  });
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape') {
+      document.querySelectorAll('.modal-mask.show').forEach(function (m) { m.classList.remove('show'); });
+    }
+  });
+  document.getElementById('submitConfirm').addEventListener('click', function () {
+    var val = document.getElementById('submitText').value.trim();
+    closeModal('submitModal');
+    document.getElementById('submitText').value = '';
+    showToast(val ? '投稿方向已记录，感谢参与' : '请填写素材方向后再提交');
+  });
+  document.getElementById('reportConfirm').addEventListener('click', function () {
+    var val = document.getElementById('reportText').value.trim();
+    closeModal('reportModal');
+    document.getElementById('reportText').value = '';
+    showToast(val ? '反馈已收到，我们会尽快核对' : '请描述具体问题后再提交');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function () {
+    if (window.scrollY > 420) { toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, { passive: true });
+  toTop.addEventListener('click', function () {
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+})();
+</script>
+</body>
+</html>
